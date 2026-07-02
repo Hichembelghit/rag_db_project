@@ -1,0 +1,29 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# LlamaIndex persisted storage
+.tweet_index/
+
+# Local database files
+tweets.db
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Test and type check caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Coverage
+.coverage
+coverage.xml
